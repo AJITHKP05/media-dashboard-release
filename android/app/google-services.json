@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249974149109",
+    "project_id": "media-dashboard-c0298",
+    "storage_bucket": "media-dashboard-c0298.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249974149109:android:372d91ac6d8b83a4981abc",
+        "android_client_info": {
+          "package_name": "com.media.dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5U-oOyV72IXAXFGema2W9iAyBYSghut4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
